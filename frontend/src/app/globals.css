@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-onest), system-ui, sans-serif;
+  --font-display: var(--font-unbounded), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+  --font-heading: var(--font-unbounded), system-ui, sans-serif;
+  --color-amber-cinema: var(--amber-cinema);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  color-scheme: dark;
+  --background: #08080A;
+  --foreground: #F5F5F7;
+  --card: #121216;
+  --card-foreground: #F5F5F7;
+  --popover: #16161B;
+  --popover-foreground: #F5F5F7;
+  --primary: #E5A93C;
+  --primary-foreground: #08080A;
+  --secondary: #1A1A20;
+  --secondary-foreground: #F5F5F7;
+  --muted: #16161B;
+  --muted-foreground: #8E8E98;
+  --accent: #1E1E25;
+  --accent-foreground: #F5F5F7;
+  --amber-cinema: #E5A93C;
+  --destructive: #E5484D;
+  --border: rgba(255, 255, 255, 0.09);
+  --input: rgba(255, 255, 255, 0.12);
+  --ring: #E5A93C;
+  --radius: 0.625rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/60;
+  }
+  html {
+    @apply font-sans scroll-smooth bg-[#08080A] text-[#F5F5F7];
+  }
+  body {
+    @apply bg-[#08080A] text-[#F5F5F7] antialiased selection:bg-[#E5A93C]/25 selection:text-white;
+  }
+  :where(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid #E5A93C;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-unbounded), system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

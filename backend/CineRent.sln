@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5E2A585A-999E-448E-88C3-3485BB7DB17C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineRent.Domain", "src\CineRent.Domain\CineRent.Domain.csproj", "{CE0515DC-9758-45D4-8AC7-C24B9E2A3783}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineRent.Application", "src\CineRent.Application\CineRent.Application.csproj", "{117816DD-00BA-4E03-8570-88643D13AC38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineRent.Infrastructure", "src\CineRent.Infrastructure\CineRent.Infrastructure.csproj", "{570848D3-38B0-4141-9EA9-B2FB8ABD1E4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineRent.Api", "src\CineRent.Api\CineRent.Api.csproj", "{F382D177-2E88-4B90-8102-8D0121CF1C24}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C587821D-7F69-4633-9E2B-B648A11507E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineRent.Tests", "tests\CineRent.Tests\CineRent.Tests.csproj", "{5A177220-D7A9-403D-A05D-5D689E9CA7F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE0515DC-9758-45D4-8AC7-C24B9E2A3783}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE0515DC-9758-45D4-8AC7-C24B9E2A3783}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE0515DC-9758-45D4-8AC7-C24B9E2A3783}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE0515DC-9758-45D4-8AC7-C24B9E2A3783}.Release|Any CPU.Build.0 = Release|Any CPU
+		{117816DD-00BA-4E03-8570-88643D13AC38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{117816DD-00BA-4E03-8570-88643D13AC38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{117816DD-00BA-4E03-8570-88643D13AC38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{117816DD-00BA-4E03-8570-88643D13AC38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{570848D3-38B0-4141-9EA9-B2FB8ABD1E4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{570848D3-38B0-4141-9EA9-B2FB8ABD1E4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{570848D3-38B0-4141-9EA9-B2FB8ABD1E4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{570848D3-38B0-4141-9EA9-B2FB8ABD1E4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F382D177-2E88-4B90-8102-8D0121CF1C24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F382D177-2E88-4B90-8102-8D0121CF1C24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F382D177-2E88-4B90-8102-8D0121CF1C24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F382D177-2E88-4B90-8102-8D0121CF1C24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A177220-D7A9-403D-A05D-5D689E9CA7F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A177220-D7A9-403D-A05D-5D689E9CA7F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A177220-D7A9-403D-A05D-5D689E9CA7F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A177220-D7A9-403D-A05D-5D689E9CA7F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CE0515DC-9758-45D4-8AC7-C24B9E2A3783} = {5E2A585A-999E-448E-88C3-3485BB7DB17C}
+		{117816DD-00BA-4E03-8570-88643D13AC38} = {5E2A585A-999E-448E-88C3-3485BB7DB17C}
+		{570848D3-38B0-4141-9EA9-B2FB8ABD1E4B} = {5E2A585A-999E-448E-88C3-3485BB7DB17C}
+		{F382D177-2E88-4B90-8102-8D0121CF1C24} = {5E2A585A-999E-448E-88C3-3485BB7DB17C}
+		{5A177220-D7A9-403D-A05D-5D689E9CA7F4} = {C587821D-7F69-4633-9E2B-B648A11507E4}
+	EndGlobalSection
+EndGlobal
